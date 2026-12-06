@@ -1,0 +1,27 @@
+/* Arabic is the explanation language; exam wording and terminology remain English. */
+.english-subtitle{display:block;font-family:'Manrope','Segoe UI',sans-serif;font-size:.78em;font-weight:600;letter-spacing:0;line-height:1.6;color:var(--muted);margin-top:7px;text-align:left;direction:ltr;unicode-bidi:isolate}
+.chapter-hero .english-subtitle{color:inherit;opacity:.8;font-size:.5em;line-height:1.7}
+.chapter-card .english-subtitle{font-size:.78rem;line-height:1.5;margin-top:5px}
+.toc .english-subtitle{font-size:.75rem;line-height:1.4}
+.technical-term{font-family:'DM Sans','Segoe UI',sans-serif;font-weight:600;unicode-bidi:isolate;line-height:inherit}
+.exam-terms{padding:12px 0 18px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+.term-label{display:block;font-size:.78rem;color:var(--muted);margin-bottom:9px}
+.term-chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start}
+.term-chip{font-family:'DM Sans','Segoe UI',sans-serif;font-size:.875rem;line-height:1.5;padding:7px 11px;border:1px solid var(--line);border-radius:9px;background:var(--surface2);color:var(--accent);text-align:left}
+button.term-chip:hover{background:var(--soft);border-color:var(--accent)}
+.term-dictionary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.term-entry{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:23px}
+.term-entry h2,:root[lang=ar] .term-entry h2{font-family:'Manrope','Segoe UI',sans-serif;font-size:1.12rem;line-height:1.6;text-align:left;letter-spacing:0}
+.term-entry p{line-height:2;margin:10px 0 0;font-size:.95rem}
+#term-dialog{max-width:600px}#term-dialog h2{font:700 1.7rem/1.5 'Manrope','Segoe UI',sans-serif;text-align:left;margin:18px 0}
+#term-dialog p{font-size:1.05rem;line-height:2.1}
+.question-text[lang=en],:root[lang=ar] .question-text[lang=en]{font-family:'Manrope','Segoe UI',sans-serif;text-align:left;direction:ltr;unicode-bidi:isolate;line-height:1.65;font-size:1.3rem}
+.options[lang=en] .option{font-family:'DM Sans','Segoe UI',sans-serif;text-align:left;direction:ltr;unicode-bidi:isolate;font-size:1rem}
+.exam-answer,.review-question{display:block;font-family:'DM Sans','Segoe UI',sans-serif;text-align:left;direction:ltr;unicode-bidi:isolate;line-height:1.8}
+.feedback .exam-answer{margin:4px 0 15px}.feedback .answer-label{font-size:.85rem;margin-top:15px}
+.review-question{margin-top:8px;font-size:1rem}
+.english-rationale{border-top:1px solid var(--line);padding:13px 0;margin-top:15px}
+.english-rationale summary{font-family:'DM Sans','Segoe UI',sans-serif;font-size:.875rem;cursor:pointer;direction:ltr;text-align:left}
+.english-rationale p{font-family:'DM Sans','Segoe UI',sans-serif;line-height:1.8;text-align:left}
+.flashcard .term-chip{padding:5px 8px;font-size:.8rem}.flashcard .exam-terms{padding-bottom:12px;margin:0}
+@media(max-width:760px){.term-dictionary{grid-template-columns:1fr}.term-entry{padding:20px}.question-text[lang=en],:root[lang=ar] .question-text[lang=en]{font-size:1.12rem}.options[lang=en] .option{font-size:.95rem}.term-chip{font-size:.82rem}.chapter-hero .english-subtitle{font-size:.55em}}

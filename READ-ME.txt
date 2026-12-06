@@ -1,0 +1,57 @@
+بصيرة | Basira — Expert Systems Study Studio
+
+التشغيل
+افتح index.html بمتصفح حديث. كل الشرح والأسئلة والخطوط وGSAP والسلايدز موجودة محليًا، ولا يلزم تثبيت أو اتصال بالإنترنت.
+لو النسخة ZIP، فك الضغط أولًا بالكامل ثم افتح index.html. احتفظ بالمجلدات المجاورة له.
+
+المحتوى
+9 شباتر، 56 فكرة مشروحة بالعربية والإنجليزية، و145 سؤالًا مفسّرًا:
+35 من الورقة المنسقة المرفقة (30 MCQ و5 صح/غلط).
+11 من أسئلة المحاضرات، مع توضيح الصياغات غير الدقيقة.
+41 من الورقة المصوّرة الأقدم، مع توضيح أي افتراض في السؤال.
+58 سؤالًا تدريبيًا جديدًا؛ توقعات للتدريب وليست ضمانًا لمحتوى الامتحان.
+
+الملف الأساسي: 233 صفحة. الامتحانات: 7 صفحات.
+أول محاضرتين مدموجتان في المصدر؛ الفصل هنا حسب الموضوع إلى ص1–24 وص25–37، ثم بقية المحاضرات في ترتيبها.
+أطلس المصادر يتيح عرض كل صفحة، كما توجد نسختا PDF الأصليتان داخل sources.
+الملحق يشرح الموضوعات الموجودة في الامتحان القديم خارج المذكرة الحالية، ويفصلها عن المنهج.
+لم يقدم الملف نموذج إجابة رسميًا. الحلول مبنية على الاستدلال، والعلامات بالقلم ليست مرجع تصحيح.
+أربعة بنود قديمة لا تدخل التصحيح الرقمي بسبب مشكلة صياغة أو نقص: Lattice، Bayes باحتمالات قبلية غير شاملة، الرسم العددي للـCentroid، وجملة System domain. تم شرحها في الملحق.
+
+المزايا
+زر اللغة يبدل الشرح واتجاه القراءة وتوزيع الصفحة والألوان.
+زر الثيم يبدل Light/Dark بموجة GSAP، مع احترام تفضيل تقليل الحركة.
+تدريب باختيار الشابتر والمصدر، وتصحيح بعد تأكيد الاختيار.
+امتحان متوازن: 30 سؤالًا من الشباتر التسعة، 45 دقيقة، والتصحيح بعد التسليم.
+المعمل: DFS وBFS وUCS، وتسلسل أمامي/خلفي، وجدول صدق تفاعلي.
+حفظ الأفكار، وبطاقات استرجاع، وبحث باللغتين، وطباعة الشرح.
+
+الحفظ
+التقدم محفوظ في هذا المتصفح وعلى هذا المسار/العنوان، ولا تتم مزامنته بين الأجهزة.
+استخدم «تصدير نسخة من التقدم» قبل نقل الموقع، ثم «استعد التقدم» في النسخة الجديدة.
+الامتحان غير المكتمل لا يستمر بعد إعادة تحميل الموقع، والوقت مستمر عند التنقل بين أقسامه.
+
+النشر
+هذه نسخة محلية. لم يتم نشر ملفات المقرر والامتحانات إلى الإنترنت.
+طلب النشر إلى Sites توقف بسبب رفض المراجعة التلقائية رفع الملفات دون إذن صريح للوجهة الخارجية.
+
+English quick start
+Extract the whole archive, then open index.html in a modern browser. All app assets are local, including fonts, GSAP, the 233 slide images and both source PDFs.
+No install, server, account or internet connection is required for study.
+Browser storage is local to the origin/path and device. Export/restore progress to transfer it. Reloading clears an unfinished mock exam.
+The notes are independently written in both languages. Question sources distinguish supplied papers, lecture exercises and new practice. Four ambiguous older items are discussed rather than scored. No authenticated answer key was provided.
+
+Third-party assets
+GSAP 3.14.2 — https://gsap.com/standard-license/ (license notice preserved in vendor/gsap.min.js).
+DM Sans, Manrope and Noto Sans Arabic from Google Fonts. Their SIL Open Font License notices are included in fonts/.
+
+Source page map
+1  The expert system                 1–24
+2  Engineering the knowledge         25–37
+3  From data to knowledge            38–82
+4  Kinds of knowledge                83–107
+5  Frames, logic and graphs          108–141
+6  Logic representation systems      142–170
+7  Inference in motion               171–196
+8  Search: depth and breadth         197–219
+9  Uniform cost search               220–233
